@@ -15,6 +15,7 @@ TOOLS = {
     "seam-guard": ("seam_repair_guard.py", True),
     "colour-spec": ("colour_role_spec.py", True),
     "pantone-quick": ("pantone_quick_match.py", True),
+    "layered-psd": ("export_layered_psd.py", True),
     "document-audit": ("document_consistency_audit.py", False),
     "visual-spec": ("render_print_spec.py", False),
 }

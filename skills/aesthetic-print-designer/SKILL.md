@@ -1,6 +1,6 @@
 ---
 name: aesthetic-print-designer
-description: Create, iterate, validate, document, and hand off original fashion textile prints from visual references, themes, trend research, saved visual collections, or optional generation canvases. Use for 印花设计、花型设计、图案设计、定位花、满版印花、边框花、工程印花、四方连续、无缝循环、repeat tile、印花审美画像、印花审美更新、印花配色、快速色彩候选、Pantone TCX 匹配、编号取色标注、印花规格单、生成规格单、Print Specification Sheet、规格单图表对应、可选飞书印花规格单、motif development、印花上身预览、接版检查、原创性初筛，或经授权的选稿闭环. Do not use for garment silhouette, pattern cutting, construction, or technical flats except when a garment mockup only evaluates print placement.
+description: Create, iterate, validate, document, and hand off original fashion textile prints from visual references, themes, trend research, saved visual collections, or optional generation canvases. Use for 印花设计、花型设计、图案设计、定位花、满版印花、边框花、工程印花、四方连续、无缝循环、repeat tile、印花审美画像、印花审美更新、印花配色、PSD 分层、快速色彩候选、Pantone TCX 匹配、编号取色标注、印花规格单、生成规格单、Print Specification Sheet、规格单图表对应、可选飞书印花规格单、motif development、印花上身预览、接版检查、原创性初筛，或经授权的选稿闭环. Do not use for garment silhouette, pattern cutting, construction, or technical flats except when a garment mockup only evaluates print placement.
 ---
 
 # Aesthetic Print Designer
@@ -11,6 +11,7 @@ Turn a changing brief and visual references into an original, coherent, textile-
 
 ## Mode Routing
 
+- For **PSD 分层、印花元素分层、RGB 分层交付**, read [references/layered-psd.md](references/layered-psd.md). Use the exact source artwork and named, editable layers. Verify the saved composite, resolution and repeat as applicable. This is a standalone output mode.
 - When the user explicitly asks to create or update a persistent **personal print-aesthetic profile**, read `references/user-aesthetic-profile.md` and use `assets/user-aesthetic-profile-template.md`. Analysis may be read-only; do not create or update a profile file unless the user asked for that write. A newly synthesized profile remains `candidate` until the user approves it.
 - For a lightweight lookup from one or more supplied or already sampled HEX values, read `references/pantone-quick-match.md` and run `python3 scripts/run_print_tool.py pantone-quick ...`. Keep the result outside closure and label it a screen-computed candidate with physical review pending.
 - For a standalone request such as **生成规格单、出印花规格单、Print Specification Sheet、印花设计规格单**, read `references/pantone-spec-sheet.md` and use `assets/print-spec-sheet-template.md`. Start the independent **Print Specification Sheet / 印花规格单** output mode for designer, merchandising, or pattern-room alignment. Do not start tracked closure, supplier handoff, an external/cloud-document write, or a production-approval workflow unless the user separately requests and authorizes it.
@@ -143,6 +144,7 @@ Keep these gates separate: `direction selected`, `digital integrity passed`, `sp
 - **Print concept:** premise, motif hierarchy, palette, print architecture, and prompt.
 - **Repeat candidate:** square tile plus repeat preview; state that edge and production checks remain required.
 - **Validated digital repeat:** final tile, edge metrics, half-offset check, 3 × 3 preview, palette count, and validation report.
+- **Layered PSD:** editable named RGB layers, verified resolution, pixel and file-scale dimensions, and source-composite and repeat status when applicable.
 - **Placement artwork:** artwork boundary, orientation, scale, anchor point, and intended garment zone.
 - **Colourways:** keep composition fixed and change palette hierarchy deliberately.
 - **Garment mockup:** evaluate print scale and placement only; do not present the garment as a resolved fashion design.

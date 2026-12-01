@@ -116,6 +116,7 @@ Do not upload, send, contact a supplier, or start production handoff.
 - placement, all-over, border, engineered, panel, directional, half-drop, and four-way print routing;
 - motif hierarchy, series identity, quality review, and garment-surface mockups;
 - edge lock, half-offset, 3 × 3 preview, bounded seam repair, and truthful repeat status;
+- [layered RGB PSD export](skills/aesthetic-print-designer/references/layered-psd.md) from named motif and ground masks, with exact composite and optional repeat-edge checks (available in the repository copy);
 - role-locked colour extraction, CIEDE2000 candidate matching, numbered callouts, and one-to-one table mapping;
 - standardized Print Specification Sheets for design, merchandising, and pattern-room alignment, with Print ID, source lock, repeat or placement, colour, material/process, file-technical, status, and open-item fields;
 - an English two-page visual PDF preset: numbered artwork and source-colour swatches on page 1; an intact colour table, technical fields, notes, and status on page 2;
